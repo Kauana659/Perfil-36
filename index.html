@@ -1,497 +1,493 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SINGULAR LTDA</title>
+<meta name="og:title" content="SINGULAR LTDA - SINGULAR LTDA" />
+<meta name="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="SINGULAR LTDA" />
+<meta name="description" content="SINGULAR LTDA - CNPJ 48.645.776/0001-95. Atividades de apoio à educação, treinamento e consultoria, em Uberlândia/MG." />
 
-<meta name="facebook-domain-verification" content="lnjwjyvaivc7zce20p4dm1s577awxv" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "SINGULAR LTDA",
+  "legalName": "SINGULAR LTDA",
+  "alternateName": "SINGULAR LTDA",
+  "taxID": "48.645.776/0001-95",
+  "vatID": "48645776000195",
+  "foundingDate": "2022-11-17",
+  "description": "Atividades de apoio à educação, exceto caixas escolares.",
+  "url": "https://singularltda.com.br",
+  "telephone": "+5515985632140",
+  "email": "contato@singularltda.com.br",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Atilio Valentini, 1231, Apt 204",
+    "addressLocality": "Uberlândia",
+    "addressRegion": "MG",
+    "postalCode": "38408-214",
+    "addressCountry": "BR"
+  },
+  "founder": [
+    { "@type": "Person", "name": "Mucio Jose de Resende Junior" },
+    { "@type": "Person", "name": "Muriel Lemes Moreira Resende" }
+  ],
+  "areaServed": "Uberlândia, MG",
+  "knowsAbout": "Atividades de apoio à educação (CNAE 85.50-3-02)"
+}
+</script>
 
-  
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Singular LTDA</title>
-  <meta name="og:title" content="Singular LTDA" />
-  <meta name="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Singular LTDA" />
-  <meta name="description" content="Singular LTDA - CNPJ 48.645.776/0001-95. Atividades de apoio à educação, treinamento profissional e consultoria em Uberlândia/MG." />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Singular LTDA",
-    "legalName": "Singular LTDA",
-    "alternateName": "Singular",
-    "taxID": "48.645.776/0001-95",
-    "vatID": "48645776000195",
-    "foundingDate": "2022-11-17",
-    "description": "Atividades de apoio à educação, treinamento em desenvolvimento profissional e gerencial, e consultoria, prestadas pela Singular LTDA.",
-    "url": "https://singularltda.com.br",
-    "telephone": "+5515998760045",
-    "email": "contato@singularltda.com.br",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Rua Atilio Valentini, 1231, Apt 204",
-      "addressLocality": "Uberlândia",
-      "addressRegion": "MG",
-      "postalCode": "38408-214",
-      "addressCountry": "BR"
-    },
-    "founder": [
-      { "@type": "Person", "name": "Mucio Jose de Resende Junior" },
-      { "@type": "Person", "name": "Muriel Lemes Moreira Resende" }
-    ],
-    "areaServed": "Uberlândia, MG",
-    "knowsAbout": "Atividades de apoio à educação, exceto caixas escolares (CNAE 85.50-3-02)"
+  :root {
+    --primary: #1f5f5b;
+    --primary-dark: #163f3c;
+    --bg-soft: #f2f7f6;
+    --bg-line: #dfebe9;
+    --ink: #142523;
+    --accent: #d9a441;
+    --accent-dark: #b6852b;
+    --white: #fefefe;
+    --text: #2f403d;
+    --muted: #6c7a78;
+    --border: #dfebe9;
+    --footer-bg: #0f1c1a;
   }
-  </script>
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
 
-    :root {
-      --plum: #4b2e6b;
-      --plum-dark: #2a1740;
-      --lilac: #f3eef8;
-      --lilac-line: #e3d7ee;
-      --ink: #201a26;
-      --gold: #d4a13d;
-      --gold-dark: #b3842a;
-      --white: #fdfcfe;
-      --text: #45404b;
-      --muted: #746e7c;
-      --border: #e6def0;
-      --footer-bg: #17101f;
-    }
+  body {
+    font-family: 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.65;
+  }
 
-    html { scroll-behavior: smooth; }
+  h1, h2, h3, .nav-brand, .logo-initial {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    letter-spacing: -0.01em;
+  }
 
-    body {
-      font-family: 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif;
-      color: var(--text);
-      background: var(--white);
-      line-height: 1.65;
-    }
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    height: 64px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    border-bottom: 3px solid var(--primary);
+  }
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+  .nav-brand .logo-initial {
+    background: var(--primary);
+    color: var(--white);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    list-style: none;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.78);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-links .btn-nav {
+    background: var(--accent);
+    color: var(--ink);
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+    font-weight: 700;
+  }
+  .nav-links .btn-nav:hover { background: var(--accent-dark); color: var(--white); }
 
-    h1, h2, h3, .nav-brand, .logo-initial {
-      font-family: 'Georgia', 'Times New Roman', serif;
-      letter-spacing: -0.01em;
-    }
+  /* HERO */
+  #home {
+    background:
+      repeating-linear-gradient(135deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 2px, transparent 2px, transparent 26px),
+      linear-gradient(160deg, var(--ink) 0%, var(--primary-dark) 100%);
+    color: var(--white);
+    padding: 5.5rem 2rem 4.5rem;
+    text-align: center;
+    position: relative;
+  }
+  #home .eyebrow {
+    font-family: 'Helvetica Neue', sans-serif;
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--accent);
+    padding: 0.35rem 0.9rem;
+    border-radius: 4px;
+    margin-bottom: 1.3rem;
+  }
+  #home h1 {
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.2rem;
+    line-height: 1.2;
+  }
+  #home p {
+    max-width: 680px;
+    margin: 0 auto 2rem;
+    font-size: 1.05rem;
+    font-family: 'Helvetica Neue', sans-serif;
+    color: rgba(255,255,255,0.78);
+  }
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: var(--ink);
+    padding: 0.75rem 1.6rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+    letter-spacing: 0.02em;
+  }
+  .btn-primary:hover { background: var(--accent-dark); color: var(--white); }
+  .btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 0.75rem 1.6rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  .btn-secondary:hover { background: rgba(255,255,255,0.1); }
 
-    /* NAV */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 2rem;
-      height: 64px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.25);
-      border-bottom: 3px solid var(--gold);
-    }
-    .nav-brand {
-      display: flex;
-      align-items: center;
-      gap: 0.7rem;
-      color: var(--white);
-      font-weight: 700;
-      font-size: 1rem;
-      letter-spacing: 0.02em;
-      text-decoration: none;
-    }
-    .nav-brand .logo-initial {
-      background: var(--gold);
-      color: var(--ink);
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 1.1rem;
-      flex-shrink: 0;
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.6rem;
-      list-style: none;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    .nav-links a {
-      color: rgba(255,255,255,0.78);
-      text-decoration: none;
-      font-size: 0.88rem;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--gold); }
-    .nav-links .btn-nav {
-      background: var(--plum);
-      color: var(--white);
-      padding: 0.4rem 1rem;
-      border-radius: 4px;
-      font-weight: 700;
-    }
-    .nav-links .btn-nav:hover { background: var(--plum-dark); }
+  /* SECTIONS */
+  section { padding: 4.5rem 2rem; }
+  .container { max-width: 920px; margin: 0 auto; }
+  .section-label {
+    font-family: 'Helvetica Neue', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--primary-dark);
+    margin-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: clamp(1.4rem, 3vw, 1.95rem);
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 1.3rem;
+    line-height: 1.3;
+  }
+  p {
+    color: var(--muted);
+    margin-bottom: 1rem;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  p:last-child { margin-bottom: 0; }
 
-    /* HERO */
-    #home {
-      background:
-        repeating-linear-gradient(135deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 2px, transparent 2px, transparent 26px),
-        linear-gradient(160deg, var(--ink) 0%, var(--plum) 100%);
-      color: var(--white);
-      padding: 5.5rem 2rem 4.5rem;
-      text-align: center;
-      position: relative;
-    }
-    #home .eyebrow {
-      font-family: 'Helvetica Neue', sans-serif;
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--ink);
-      background: var(--gold);
-      padding: 0.35rem 0.9rem;
-      border-radius: 4px;
-      margin-bottom: 1.3rem;
-    }
-    #home h1 {
-      font-size: clamp(1.7rem, 4.2vw, 2.7rem);
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      margin-bottom: 1.2rem;
-      line-height: 1.2;
-    }
-    #home p {
-      max-width: 680px;
-      margin: 0 auto 2rem;
-      font-size: 1.05rem;
-      font-family: 'Helvetica Neue', sans-serif;
-      color: rgba(255,255,255,0.78);
-    }
-    .hero-btns {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    .btn-primary {
-      background: var(--gold);
-      color: var(--ink);
-      padding: 0.75rem 1.6rem;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.95rem;
-      transition: background 0.2s;
-      letter-spacing: 0.02em;
-    }
-    .btn-primary:hover { background: var(--gold-dark); color: var(--white); }
-    .btn-secondary {
-      background: transparent;
-      color: var(--white);
-      border: 1px solid rgba(255,255,255,0.5);
-      padding: 0.75rem 1.6rem;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: background 0.2s;
-    }
-    .btn-secondary:hover { background: rgba(255,255,255,0.1); }
+  /* SOBRE */
+  #sobre { background: var(--bg-soft); }
+  .sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+    margin-top: 2rem;
+  }
+  @media (max-width: 640px) { .sobre-grid { grid-template-columns: 1fr; } }
+  .sobre-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 4px;
+    padding: 1.6rem;
+  }
+  .sobre-box h3 {
+    font-family: 'Helvetica Neue', sans-serif;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--primary-dark);
+    margin-bottom: 0.7rem;
+    font-weight: 800;
+  }
+  .sobre-box p { font-size: 0.95rem; }
 
-    /* SECTIONS */
-    section { padding: 4.5rem 2rem; }
-    .container { max-width: 920px; margin: 0 auto; }
-    .section-label {
-      font-family: 'Helvetica Neue', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-dark);
-      margin-bottom: 0.6rem;
-    }
-    h2 {
-      font-size: clamp(1.4rem, 3vw, 1.95rem);
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 1.3rem;
-      line-height: 1.3;
-    }
-    p {
-      color: var(--muted);
-      margin-bottom: 1rem;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    p:last-child { margin-bottom: 0; }
+  /* SERVIÇOS / ATIVIDADES */
+  #servicos { background: var(--white); }
+  .services-list {
+    list-style: none;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  .services-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1rem 1.2rem;
+    font-size: 0.94rem;
+    color: var(--text);
+  }
+  .services-list .tag {
+    flex-shrink: 0;
+    background: var(--ink);
+    color: var(--accent);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    margin-top: 1px;
+    white-space: nowrap;
+    text-transform: uppercase;
+  }
+  .services-list .tag.principal { background: var(--primary); color: var(--white); }
+  .services-list .tag.secundaria { background: var(--accent-dark); color: var(--white); }
 
-    /* SOBRE */
-    #sobre { background: var(--lilac); }
-    .sobre-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      align-items: start;
-      margin-top: 2rem;
-    }
-    @media (max-width: 640px) { .sobre-grid { grid-template-columns: 1fr; } }
-    .sobre-box {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--plum);
-      border-radius: 4px;
-      padding: 1.6rem;
-    }
-    .sobre-box h3 {
-      font-family: 'Helvetica Neue', sans-serif;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--gold-dark);
-      margin-bottom: 0.7rem;
-      font-weight: 800;
-    }
-    .sobre-box p { font-size: 0.95rem; }
+  /* DADOS */
+  #dados { background: var(--bg-soft); }
+  .dados-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+    background: var(--white);
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  .dados-table tr { border-bottom: 1px solid var(--border); }
+  .dados-table tr:last-child { border-bottom: none; }
+  .dados-table td {
+    padding: 0.85rem 1.15rem;
+    font-size: 0.9rem;
+  }
+  .dados-table td:first-child {
+    font-weight: 800;
+    color: var(--ink);
+    width: 38%;
+    background: #e6f0ef;
+  }
+  .dados-table td:last-child { color: var(--text); }
+  .dados-table a { color: var(--primary-dark); text-decoration: none; }
+  .dados-table a:hover { text-decoration: underline; }
+  .badge-ativa {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 800;
+    padding: 0.15rem 0.6rem;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
 
-    /* SERVIÇOS / ATIVIDADES */
-    #servicos { background: var(--white); }
-    .services-list {
-      list-style: none;
-      margin-top: 2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    .services-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.9rem;
-      background: var(--lilac);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1rem 1.2rem;
-      font-size: 0.94rem;
-      color: var(--text);
-    }
-    .services-list .tag {
-      flex-shrink: 0;
-      background: var(--ink);
-      color: var(--gold);
-      font-size: 0.68rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      padding: 0.2rem 0.5rem;
-      border-radius: 3px;
-      margin-top: 1px;
-      white-space: nowrap;
-      text-transform: uppercase;
-    }
-    .services-list .tag.principal { background: var(--gold); color: var(--ink); }
+  /* SÓCIOS */
+  #socios { background: var(--white); }
+  .socio-card {
+    margin-top: 2rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1.5rem 1.7rem;
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+  }
+  .socio-card + .socio-card { margin-top: 1rem; }
+  .socio-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+  }
+  .socio-card h3 { font-size: 1.02rem; color: var(--ink); margin-bottom: 0.25rem; }
+  .socio-card p { font-size: 0.9rem; margin-bottom: 0; font-family: 'Helvetica Neue', sans-serif; }
 
-    /* DADOS */
-    #dados { background: var(--lilac); }
-    .dados-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 2rem;
-      background: var(--white);
-      border-radius: 4px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    .dados-table tr { border-bottom: 1px solid var(--border); }
-    .dados-table tr:last-child { border-bottom: none; }
-    .dados-table td {
-      padding: 0.85rem 1.15rem;
-      font-size: 0.9rem;
-    }
-    .dados-table td:first-child {
-      font-weight: 800;
-      color: var(--ink);
-      width: 38%;
-      background: #ece2f4;
-    }
-    .dados-table td:last-child { color: var(--text); }
-    .dados-table a { color: var(--gold-dark); text-decoration: none; }
-    .dados-table a:hover { text-decoration: underline; }
-    .badge-ativa {
-      display: inline-block;
-      background: var(--plum);
-      color: #fff;
-      font-size: 0.76rem;
-      font-weight: 800;
-      padding: 0.15rem 0.6rem;
-      border-radius: 3px;
-      text-transform: uppercase;
-    }
+  /* MISSÃO */
+  #missao { background: var(--ink); color: var(--white); }
+  #missao h2 { color: var(--white); }
+  #missao p { color: rgba(255,255,255,0.75); }
+  .missao-highlight {
+    margin-top: 2rem;
+    background: rgba(255,255,255,0.06);
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 1.3rem 1.5rem;
+    font-size: 0.97rem;
+    color: rgba(255,255,255,0.9);
+    font-family: 'Helvetica Neue', sans-serif;
+  }
 
-    /* SÓCIOS */
-    #socios { background: var(--white); }
-    .socio-card {
-      margin-top: 2rem;
-      background: var(--lilac);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1.5rem 1.7rem;
-      display: flex;
-      align-items: center;
-      gap: 1.1rem;
-    }
-    .socio-card + .socio-card { margin-top: 1rem; }
-    .socio-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      background: var(--ink);
-      color: var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 1.25rem;
-      flex-shrink: 0;
-    }
-    .socio-card h3 { font-size: 1.02rem; color: var(--ink); margin-bottom: 0.25rem; }
-    .socio-card p { font-size: 0.9rem; margin-bottom: 0; font-family: 'Helvetica Neue', sans-serif; }
+  /* CONTATO */
+  #contato-section { background: var(--bg-soft); }
+  .contato-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 800px) { .contato-grid { grid-template-columns: 1fr; } }
+  .contato-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1.5rem;
+  }
+  .contato-card h3 { font-size: 1rem; color: var(--ink); margin-bottom: 0.6rem; }
+  .contato-card p { font-size: 0.93rem; font-family: 'Helvetica Neue', sans-serif; }
+  .contato-card a { color: var(--primary-dark); text-decoration: none; }
+  .contato-card a:hover { text-decoration: underline; }
 
-    /* MISSÃO */
-    #missao { background: var(--ink); color: var(--white); }
-    #missao h2 { color: var(--white); }
-    #missao p { color: rgba(255,255,255,0.75); }
-    .missao-highlight {
-      margin-top: 2rem;
-      background: rgba(255,255,255,0.06);
-      border-left: 4px solid var(--gold);
-      border-radius: 4px;
-      padding: 1.3rem 1.5rem;
-      font-size: 0.97rem;
-      color: rgba(255,255,255,0.9);
-      font-family: 'Helvetica Neue', sans-serif;
-    }
+  /* FOOTER */
+  footer {
+    background: var(--footer-bg);
+    color: rgba(255,255,255,0.6);
+    padding: 2.2rem 2rem;
+    font-size: 0.8rem;
+    text-align: center;
+    line-height: 1.8;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  footer strong { color: rgba(255,255,255,0.88); }
+  .footer-links {
+    margin-top: 0.9rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.6rem;
+    flex-wrap: wrap;
+  }
+  .footer-links a {
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-size: 0.8rem;
+  }
+  .footer-links a:hover { color: rgba(255,255,255,0.85); }
+  .back-top {
+    display: inline-block;
+    margin-top: 1rem;
+    background: var(--accent);
+    color: var(--ink);
+    padding: 0.35rem 0.85rem;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
 
-    /* CONTATO */
-    #contato-section { background: var(--lilac); }
-    .contato-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 2rem;
-      margin-top: 2rem;
-    }
-    @media (max-width: 800px) { .contato-grid { grid-template-columns: 1fr; } }
-    .contato-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1.5rem;
-    }
-    .contato-card h3 { font-size: 1rem; color: var(--ink); margin-bottom: 0.6rem; }
-    .contato-card p { font-size: 0.93rem; font-family: 'Helvetica Neue', sans-serif; }
-    .contato-card a { color: var(--gold-dark); text-decoration: none; }
-    .contato-card a:hover { text-decoration: underline; }
+  /* MODAL */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15,28,26,0.62);
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  .modal-overlay.active { display: flex; }
+  .modal-box {
+    background: var(--white);
+    border-radius: 6px;
+    max-width: 660px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 2rem;
+    position: relative;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  .modal-box h2 { font-size: 1.2rem; margin-bottom: 1rem; }
+  .modal-box h3 { font-size: 0.95rem; color: var(--primary-dark); margin: 1.2rem 0 0.4rem; }
+  .modal-box p, .modal-box li { font-size: 0.88rem; color: var(--muted); }
+  .modal-box ul { padding-left: 1.2rem; }
+  .modal-close {
+    position: absolute;
+    top: 1rem; right: 1rem;
+    background: none; border: none;
+    font-size: 1.3rem; cursor: pointer; color: var(--muted);
+  }
 
-    /* FOOTER */
-    footer {
-      background: var(--footer-bg);
-      color: rgba(255,255,255,0.6);
-      padding: 2.2rem 2rem;
-      font-size: 0.8rem;
-      text-align: center;
-      line-height: 1.8;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    footer strong { color: rgba(255,255,255,0.88); }
-    .footer-links {
-      margin-top: 0.9rem;
-      display: flex;
-      justify-content: center;
-      gap: 1.6rem;
-      flex-wrap: wrap;
-    }
-    .footer-links a {
-      color: rgba(255,255,255,0.5);
-      text-decoration: none;
-      font-size: 0.8rem;
-    }
-    .footer-links a:hover { color: rgba(255,255,255,0.85); }
-    .back-top {
-      display: inline-block;
-      margin-top: 1rem;
-      background: var(--gold);
-      color: var(--ink);
-      padding: 0.35rem 0.85rem;
-      border-radius: 3px;
-      text-decoration: none;
-      font-size: 0.8rem;
-      font-weight: 800;
-    }
+  .stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 2px solid var(--accent);
+    color: var(--white);
+    background: rgba(217,164,65,0.16);
+    border-radius: 4px;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
 
-    /* MODAL */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(23,16,31,0.62);
-      z-index: 200;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-    }
-    .modal-overlay.active { display: flex; }
-    .modal-box {
-      background: var(--white);
-      border-radius: 6px;
-      max-width: 660px;
-      width: 100%;
-      max-height: 85vh;
-      overflow-y: auto;
-      padding: 2rem;
-      position: relative;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-    .modal-box h2 { font-size: 1.2rem; margin-bottom: 1rem; }
-    .modal-box h3 { font-size: 0.95rem; color: var(--gold-dark); margin: 1.2rem 0 0.4rem; }
-    .modal-box p, .modal-box li { font-size: 0.88rem; color: var(--muted); }
-    .modal-box ul { padding-left: 1.2rem; }
-    .modal-close {
-      position: absolute;
-      top: 1rem; right: 1rem;
-      background: none; border: none;
-      font-size: 1.3rem; cursor: pointer; color: var(--muted);
-    }
-
-    /* Stamp badge signature element */
-    .stamp {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      border: 2px solid var(--gold);
-      color: var(--white);
-      background: rgba(212,161,61,0.18);
-      border-radius: 4px;
-      padding: 0.3rem 0.8rem;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-top: 1rem;
-      font-family: 'Helvetica Neue', sans-serif;
-    }
-
-    /* MOBILE NAV */
-    @media (max-width: 600px) {
-      .nav-links { display: none; }
-      nav { padding: 0 1rem; }
-    }
-  </style>
+  /* MOBILE NAV */
+  @media (max-width: 600px) {
+    .nav-links { display: none; }
+    nav { padding: 0 1rem; }
+  }
+</style>
 </head>
 <body>
 
@@ -499,27 +495,27 @@
 <nav id="home">
   <a class="nav-brand" href="#home">
     <span class="logo-initial">S</span>
-    Singular LTDA
+    SINGULAR LTDA
   </a>
   <ul class="nav-links">
     <li><a href="#home">Home</a></li>
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#servicos">Atividades</a></li>
     <li><a href="#dados">Dados oficiais</a></li>
-    <li><a href="https://wa.me/5515998760045?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-nav" target="_blank" rel="noopener">Contato</a></li>
+    <li><a href="https://wa.me/5515985632140?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-nav" target="_blank" rel="noopener">Contato</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
 <section id="hero-section" style="padding:0;">
   <div id="home" style="padding:5.5rem 2rem 4.5rem; text-align:center;">
-    <div class="eyebrow">Apoio à Educação e Consultoria</div>
-    <h1>Singular LTDA</h1>
-    <p>Atividades de apoio à educação, treinamento em desenvolvimento profissional e gerencial, e consultoria, com foco em resultados e qualidade.</p>
-    <p style="color:rgba(255,255,255,0.78); max-width:680px; margin:0 auto 2rem;">Atuamos em Uberlândia/MG, atendendo clientes que buscam soluções educacionais e de consultoria com regularidade e comprometimento.</p>
+    <div class="eyebrow">Apoio à Educação e Desenvolvimento Profissional</div>
+    <h1>SINGULAR LTDA</h1>
+    <p>Atividades de apoio à educação, treinamento em desenvolvimento profissional e gerencial, e consultoria em negócios e agropecuária.</p>
+    <p style="color:rgba(255,255,255,0.78); max-width:680px; margin:0 auto 2rem;">Atuamos em Uberlândia/MG, oferecendo suporte educacional, treinamentos e intermediação de negócios para clientes e parceiros.</p>
     <div class="hero-btns">
       <a href="#servicos" class="btn-primary">Ver atividades</a>
-      <a href="https://wa.me/5515998760045?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-secondary" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a href="https://wa.me/5515985632140?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-secondary" target="_blank" rel="noopener">Chamar no WhatsApp</a>
     </div>
   </div>
 </section>
@@ -529,17 +525,17 @@
   <div class="container">
     <div class="section-label">QUEM SOMOS?</div>
     <h2>Quem somos</h2>
-    <p>A empresa <strong>Singular LTDA</strong>, registrada sob o CNPJ 48.645.776/0001-95, foi fundada em 17/11/2022 na cidade de Uberlândia, no estado de Minas Gerais.</p>
-    <p>Sua atividade principal, conforme a Receita Federal, é a prestação de atividades de apoio à educação, exceto caixas escolares. Constituída como Sociedade Empresária Limitada, enquadrada como Micro Empresa e optante pelo Simples Nacional, a empresa mantém sua situação cadastral ativa desde 17/11/2022.</p>
+    <p>A empresa <strong>SINGULAR LTDA</strong>, registrada sob o CNPJ 48.645.776/0001-95, foi fundada em 17/11/2022 na cidade de Uberlândia, no estado de Minas Gerais.</p>
+    <p>Conforme seu cadastro público, é constituída como Sociedade Empresária Limitada, enquadrada como Micro Empresa. Não é optante pelo MEI, mas é optante pelo Simples Nacional desde 01/01/2026. Sua atividade principal, conforme a Receita Federal, é atividades de apoio à educação, exceto caixas escolares. Sua situação cadastral até o momento é Ativa.</p>
     <div class="sobre-grid">
       <div class="sobre-box">
         <h3>Nossa atuação</h3>
-        <p>Oferecemos apoio à educação, treinamento em desenvolvimento profissional e gerencial, intermediação de negócios e consultoria, com foco em qualidade e resultados para nossos clientes.</p>
+        <p>Trabalhamos com apoio à educação, treinamento em desenvolvimento profissional e gerencial, intermediação de negócios e consultoria agropecuária, priorizando qualidade e proximidade com nossos clientes.</p>
       </div>
       <div class="sobre-box">
         <h3>Endereço cadastral</h3>
-        <p>Rua Atilio Valentini, 1231 — Apt 204<br>Santa Monica<br>Uberlândia – MG, CEP 38408-214</p>
-        <p style="margin-top:0.8rem;">Na Singular LTDA, valorizamos conhecimento, comprometimento e proximidade com nossos clientes.</p>
+        <p>Rua Atilio Valentini, 1231, Apt 204<br>Bairro Santa Mônica<br>Uberlândia – MG, CEP 38408-214</p>
+        <p style="margin-top:0.8rem;">Em cada serviço, o compromisso é com a qualidade, a técnica e a proximidade com nossos clientes.</p>
       </div>
     </div>
   </div>
@@ -552,11 +548,11 @@
     <h2>Atividades e serviços</h2>
     <ul class="services-list">
       <li><span class="tag principal">Principal</span> Atividades de apoio à educação, exceto caixas escolares (CNAE 85.50-3-02)</li>
-      <li><span class="tag">Secundária</span> Treinamento em desenvolvimento profissional e gerencial (CNAE 85.99-6-04)</li>
-      <li><span class="tag">Secundária</span> Outras atividades de ensino não especificadas anteriormente (CNAE 85.99-6-99)</li>
-      <li><span class="tag">Secundária</span> Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários (CNAE 74.90-1-04)</li>
-      <li><span class="tag">Secundária</span> Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias (CNAE 74.90-1-03)</li>
-      <li><span class="tag">Secundária</span> Atividades de apoio à pecuária não especificadas anteriormente (CNAE 01.62-8-99)</li>
+      <li><span class="tag secundaria">Secundária</span> Treinamento em desenvolvimento profissional e gerencial (CNAE 85.99-6-04)</li>
+      <li><span class="tag secundaria">Secundária</span> Outras atividades de ensino não especificadas anteriormente (CNAE 85.99-6-99)</li>
+      <li><span class="tag secundaria">Secundária</span> Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários (CNAE 74.90-1-04)</li>
+      <li><span class="tag secundaria">Secundária</span> Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias (CNAE 74.90-1-03)</li>
+      <li><span class="tag secundaria">Secundária</span> Atividades de apoio à pecuária não especificadas anteriormente (CNAE 01.62-8-99)</li>
     </ul>
   </div>
 </section>
@@ -565,11 +561,12 @@
 <section id="dados">
   <div class="container">
     <div class="section-label">REGISTRO PÚBLICO</div>
-    <h2>Dados oficiais — Singular LTDA</h2>
+    <h2>Dados oficiais — SINGULAR LTDA</h2>
     <table class="dados-table">
-      <tr><td>Razão Social</td><td>Singular LTDA</td></tr>
+      <tr><td>Razão Social</td><td>SINGULAR LTDA</td></tr>
+      <tr><td>Nome Fantasia</td><td>SINGULAR LTDA</td></tr>
       <tr><td>CNPJ</td><td>48.645.776/0001-95</td></tr>
-      <tr><td>Data de Abertura</td><td>17/11/2022 (3 anos, 7 meses e 23 dias)</td></tr>
+      <tr><td>Data de Abertura</td><td>17/11/2022 (3 anos, 7 meses e 24 dias)</td></tr>
       <tr><td>Porte</td><td>Micro Empresa</td></tr>
       <tr><td>Natureza Jurídica</td><td>Sociedade Empresária Limitada</td></tr>
       <tr><td>Opção pelo MEI</td><td>Não</td></tr>
@@ -580,11 +577,11 @@
       <tr><td>Situação Cadastral</td><td><span class="badge-ativa">ATIVA</span></td></tr>
       <tr><td>Data da Situação</td><td>17/11/2022</td></tr>
       <tr><td>Atividade Principal (CNAE)</td><td>85.50-3-02 — Atividades de apoio à educação, exceto caixas escolares</td></tr>
-      <tr><td>Atividades Secundárias (CNAE)</td><td>85.99-6-04 — Treinamento em desenvolvimento profissional e gerencial<br>85.99-6-99 — Outras atividades de ensino não especificadas anteriormente<br>74.90-1-04 — Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários<br>74.90-1-03 — Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias<br>01.62-8-99 — Atividades de apoio à pecuária não especificadas anteriormente</td></tr>
-      <tr><td>Endereço</td><td>Rua Atilio Valentini, 1231, Apt 204, Santa Monica, Uberlândia – MG, CEP 38408-214</td></tr>
+      <tr><td>Atividades Secundárias (CNAE)</td><td>85.99-6-04, 85.99-6-99, 74.90-1-04, 74.90-1-03, 01.62-8-99</td></tr>
+      <tr><td>Endereço</td><td>Rua Atilio Valentini, 1231, Apt 204, Bairro Santa Mônica, Uberlândia – MG, CEP 38408-214</td></tr>
       <tr><td>Município</td><td><a href="https://cnpj.biz/empresas/uberlandia-mg" target="_blank" rel="noopener">Uberlândia</a></td></tr>
       <tr><td>Estado</td><td><a href="https://cnpj.biz/empresas/estado/MG" target="_blank" rel="noopener">Minas Gerais</a></td></tr>
-      <tr><td>Telefone</td><td>(15) 99876-0045</td></tr>
+      <tr><td>Telefone</td><td>(15) 98563-2140</td></tr>
     </table>
   </div>
 </section>
@@ -592,20 +589,20 @@
 <!-- QUADRO DE SÓCIOS -->
 <section id="socios">
   <div class="container">
-    <div class="section-label">QUADRO DE SÓCIOS</div>
+    <div class="section-label">QUADRO SOCIETÁRIO</div>
     <h2>Sócios e administradores</h2>
     <div class="socio-card">
       <div class="socio-avatar">M</div>
       <div>
         <h3>Mucio Jose de Resende Junior</h3>
-        <p>Sócio-Administrador — Qualificação do responsável pela empresa</p>
+        <p>Qualificação: Sócio-Administrador</p>
       </div>
     </div>
     <div class="socio-card">
       <div class="socio-avatar">M</div>
       <div>
         <h3>Muriel Lemes Moreira Resende</h3>
-        <p>Sócio-Administrador — Qualificação do responsável pela empresa</p>
+        <p>Qualificação: Sócio-Administrador</p>
       </div>
     </div>
   </div>
@@ -616,11 +613,11 @@
   <div class="container">
     <div class="section-label" style="color:rgba(255,255,255,0.6);">NOSSA MISSÃO</div>
     <h2>Nossa missão</h2>
-    <p>A missão da Singular LTDA é oferecer soluções de apoio à educação, treinamento profissional e consultoria com qualidade e regularidade, apoiando clientes que precisam de conhecimento e suporte especializado para seu desenvolvimento.</p>
+    <p>A missão da SINGULAR LTDA é oferecer serviços de apoio à educação, treinamento profissional e consultoria em negócios com técnica, responsabilidade e agilidade, atendendo clientes em Uberlândia e região com qualidade.</p>
     <div class="missao-highlight">
-      Nosso compromisso é ser referência em apoio educacional e consultoria: conhecimento, comprometimento e proximidade com nossos clientes.
+      Nosso compromisso é entregar um serviço qualificado, dentro dos prazos combinados, priorizando a confiança e a proximidade com nossos clientes e parceiros.
     </div>
-    <p style="margin-top:1rem; font-size:0.85rem; color:rgba(255,255,255,0.55);">Singular LTDA — CNPJ 48.645.776/0001-95</p>
+    <p style="margin-top:1rem; font-size:0.85rem; color:rgba(255,255,255,0.55);">SINGULAR LTDA — CNPJ 48.645.776/0001-95</p>
     <div class="stamp">CNPJ ativo desde 2022</div>
   </div>
 </section>
@@ -629,16 +626,16 @@
 <section id="contato-section">
   <div class="container">
     <div class="section-label">FALE CONOSCO</div>
-    <h2>Contato — Singular LTDA</h2>
-    <p style="margin-bottom:1.5rem;">Entre em contato com <strong>Singular LTDA</strong> (CNPJ 48.645.776/0001-95) por qualquer um dos canais abaixo.</p>
+    <h2>Contato — SINGULAR LTDA</h2>
+    <p style="margin-bottom:1.5rem;">Entre em contato com <strong>SINGULAR LTDA</strong> (CNPJ 48.645.776/0001-95) por qualquer um dos canais abaixo.</p>
     <div class="contato-grid">
       <div class="contato-card">
         <h3>📞 Telefone</h3>
-        <p><a href="tel:+5515998760045">(15) 99876-0045</a></p>
+        <p><a href="tel:+5515985632140">(15) 98563-2140</a></p>
       </div>
       <div class="contato-card">
         <h3>💬 WhatsApp</h3>
-        <p><a href="https://wa.me/5515998760045?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Chamar no WhatsApp →</a></p>
+        <p><a href="https://wa.me/5515985632140?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Chamar no WhatsApp →</a></p>
       </div>
       <div class="contato-card">
         <h3>✉️ E-mail</h3>
@@ -650,9 +647,9 @@
 
 <!-- FOOTER -->
 <footer>
-  <strong>Singular LTDA</strong><br>
-  CNPJ: 48.645.776/0001-95 | Data de Abertura: 17/11/2022 | Porte: Micro Empresa | Natureza Jurídica: Sociedade Empresária Limitada | Situação Cadastral: ATIVA | Tipo: MATRIZ | Capital Social: R$ 5.000,00 | Endereço: Rua Atilio Valentini, 1231, Apt 204, Santa Monica, Uberlândia – MG, CEP 38408-214 | E-mail: contato@singularltda.com.br<br><br>
-  ©️ 2026 Singular LTDA. Todos os direitos reservados.
+  <strong>SINGULAR LTDA</strong><br>
+  Razão Social: SINGULAR LTDA | CNPJ: 48.645.776/0001-95 | Data de Abertura: 17/11/2022 | Porte: Micro Empresa | Natureza Jurídica: Sociedade Empresária Limitada | Situação Cadastral: ATIVA | Tipo: MATRIZ | Capital Social: R$ 5.000,00 | Endereço: Rua Atilio Valentini, 1231, Apt 204, Bairro Santa Mônica, Uberlândia – MG, CEP 38408-214 | E-mail: contato@singularltda.com.br<br><br>
+  ©️ 2026 SINGULAR LTDA. Todos os direitos reservados.<br><br>
   <div class="footer-links">
     <a href="#" id="privacy-link">Política de Privacidade</a>
     <a href="#home" class="back-top">Voltar ao topo ↑</a>
@@ -664,25 +661,25 @@
   <div class="modal-box">
     <button class="modal-close" id="modal-close-btn">✕</button>
     <h2>Política de Privacidade</h2>
-    <p><strong>Singular LTDA</strong><br>
+    <p><strong>SINGULAR LTDA</strong><br>
     CNPJ: 48.645.776/0001-95<br>
-    Endereço: Rua Atilio Valentini, 1231, Apt 204, Santa Monica, Uberlândia – MG, CEP 38408-214</p>
+    Endereço: Rua Atilio Valentini, 1231, Apt 204, Bairro Santa Mônica, Uberlândia – MG, CEP 38408-214</p>
 
     <h3>1. Finalidade</h3>
-    <p>Esta Política de Privacidade descreve como a Singular LTDA coleta, utiliza, armazena e protege dados pessoais de clientes, parceiros, fornecedores e usuários que interagem conosco por meio de nossos canais de comunicação ou durante a contratação e execução de nossos serviços.</p>
+    <p>Esta Política de Privacidade descreve como a Singular Ltda coleta, utiliza, armazena e protege dados pessoais de clientes, parceiros, fornecedores e usuários que interagem conosco por meio de nossos canais de comunicação ou durante a contratação e uso de nossos serviços.</p>
 
     <h3>2. Dados Coletados</h3>
     <p>Coletamos apenas os dados necessários para as finalidades descritas nesta política, incluindo:</p>
     <ul>
       <li>Nome, e-mail, telefone e informações necessárias ao atendimento;</li>
-      <li>Registros de comunicação, pedidos, propostas e histórico de atendimento;</li>
+      <li>Registros de comunicação, orçamentos, propostas e histórico de serviços prestados;</li>
       <li>Dados de navegação (quando aplicável), conforme políticas das plataformas utilizadas.</li>
     </ul>
 
     <h3>3. Uso dos Dados</h3>
     <p>Os dados pessoais coletados são utilizados para:</p>
     <ul>
-      <li>Prestação e gestão dos serviços comercializados;</li>
+      <li>Prestação e gestão dos serviços contratados;</li>
       <li>Comunicação operacional, administrativa e comercial;</li>
       <li>Cumprimento de obrigações legais e regulatórias;</li>
       <li>Melhoria contínua dos serviços e processos internos.</li>
@@ -698,9 +695,9 @@
     <p>Adotamos medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados, perdas ou divulgações indevidas.</p>
 
     <h3>7. Contato</h3>
-    <p>📞 Telefone: (15) 99876-0045<br>✉️ E-mail: contato@singularltda.com.br</p>
+    <p>📞 Telefone: (15) 98563-2140<br>✉️ E-mail: contato@singularltda.com.br</p>
 
-    <p style="margin-top:1.2rem; font-size:0.8rem;">Singular LTDA — CNPJ 48.645.776/0001-95 — ©️ 2026. Todos os direitos reservados.</p>
+    <p style="margin-top:1.2rem; font-size:0.8rem;">SINGULAR LTDA — CNPJ 48.645.776/0001-95 — ©️ 2026. Todos os direitos reservados.</p>
   </div>
 </div>
 
